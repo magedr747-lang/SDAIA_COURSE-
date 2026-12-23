@@ -1,0 +1,2 @@
+# SDAIA_COURSE-
+SDAIA NLP course 2026 
